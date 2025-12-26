@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* Font dan custom CSS Anda di bawah sini */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
+
+@layer base {
+  body {
+    @apply font-sans antialiased text-[#0f172a];
+  }
+
+  h1, h2, h3, .font-serif {
+    font-family: 'Playfair Display', serif;
+  }
+}
